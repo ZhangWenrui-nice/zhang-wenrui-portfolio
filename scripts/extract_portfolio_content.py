@@ -9,6 +9,9 @@ SOURCES = {
     "fudian": ROOT / "秋招投递" / "张纹瑞组诊断报告-富滇银行信用风险评估及管理对策研究.docx",
     "didi": ROOT / "秋招投递" / "滴滴平台的双边市场机制、竞争策略与反垄断分析.docx",
     "cvte": ROOT / "秋招投递" / "宸展光电深度报告20241209.docx",
+    "mcm": ROOT / "秋招投递" / "美赛论文.pdf",
+    "industrial": ROOT / "秋招投递" / "4.7版-工业先锋队-东北老旧工业厂房的改造路径探究（匿）.docx",
+    "llm_bias": ROOT / "秋招投递" / "课程论文-25210680198-张纹瑞-大语言模型在招聘评价中的偏见识别与治理.pdf",
 }
 
 
@@ -34,7 +37,8 @@ def read_docx(path: Path):
 
 result = {
     "resume": read_pdf(SOURCES["resume"]),
-    "documents": {key: read_docx(path) for key, path in SOURCES.items() if key != "resume"},
+    "documents": {key: read_docx(path) for key, path in SOURCES.items() if path.suffix.lower() == ".docx"},
+    "pdfs": {key: read_pdf(path) for key, path in SOURCES.items() if key != "resume" and path.suffix.lower() == ".pdf"},
 }
 Path("work").mkdir(exist_ok=True)
 Path("work/portfolio_content.json").write_text(
@@ -44,4 +48,5 @@ print(json.dumps({
     "resume_pages": result["resume"]["pages"],
     "resume_chars": len(result["resume"]["text"]),
     "documents": {k: {"paragraphs": len(v["paragraphs"]), "tables": len(v["tables"])} for k, v in result["documents"].items()},
+    "pdfs": {k: {"pages": v["pages"], "chars": len(v["text"])} for k, v in result["pdfs"].items()},
 }, ensure_ascii=False, indent=2))

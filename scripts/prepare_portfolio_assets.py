@@ -11,10 +11,14 @@ downloads = {
     Path(r"C:\Users\lenovo\Desktop\秋招投递\基本材料\简历-张纹瑞 - 中文版（最新）.pdf"): "resume-zhang-wenrui.pdf",
     Path(r"C:\Users\lenovo\Desktop\秋招投递\张纹瑞组诊断报告-富滇银行信用风险评估及管理对策研究.docx"): "fudian-bank-credit-risk.docx",
     Path(r"C:\Users\lenovo\Desktop\秋招投递\滴滴平台的双边市场机制、竞争策略与反垄断分析.docx"): "didi-platform-economics.docx",
-    Path(r"C:\Users\lenovo\Desktop\秋招投递\宸展光电深度报告20241209.docx"): "cvte-equity-research.docx",
+    Path(r"C:\Users\lenovo\Desktop\秋招投递\美赛论文.pdf"): "mcm-paper.pdf",
+    Path(r"C:\Users\lenovo\Desktop\秋招投递\4.7版-工业先锋队-东北老旧工业厂房的改造路径探究（匿）.docx"): "industrial-heritage-renewal.docx",
+    Path(r"C:\Users\lenovo\Desktop\秋招投递\课程论文-25210680198-张纹瑞-大语言模型在招聘评价中的偏见识别与治理.pdf"): "llm-recruitment-bias.pdf",
 }
 for src, filename in downloads.items():
-    copy2(src, public / "files" / filename)
+    destination = public / "files" / filename
+    if not destination.exists():
+        copy2(src, destination)
 
 awards = {
     Path(r"C:\Users\lenovo\Desktop\本科\奖学金\2023年\国家奖学金.JPG"): "national-scholarship.webp",
@@ -33,4 +37,10 @@ for src, filename in awards.items():
         image.thumbnail((1400, 1000), Image.Resampling.LANCZOS)
         image.save(public / "awards" / filename, "WEBP", quality=82, method=6)
 
-print(f"Prepared {len(downloads)} downloads and {len(awards)} award images")
+portrait = Path(r"C:\Users\lenovo\Desktop\微信图片_20260830160607_629_151.jpg")
+with Image.open(portrait) as image:
+    image = ImageOps.exif_transpose(image).convert("RGB")
+    image.thumbnail((1800, 2400), Image.Resampling.LANCZOS)
+    image.save(public / "portrait.webp", "WEBP", quality=86, method=6)
+
+print(f"Prepared {len(downloads)} downloads, {len(awards)} award images and portrait")

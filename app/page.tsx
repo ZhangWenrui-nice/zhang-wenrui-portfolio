@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   description: "张纹瑞的教育经历、实习经历、项目成果与荣誉证书。",
 };
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const assetPath = (path: string) => `${basePath}${path}`;
+
 const internships = [
   {
     time: "2026.03 — 2026.08",
@@ -111,7 +114,7 @@ export default function Home() {
           <a href="#projects">项目</a>
           <a href="#honors">荣誉</a>
         </nav>
-        <a className="resume-link" href="/files/resume-zhang-wenrui.pdf" target="_blank">简历 PDF ↗</a>
+        <a className="resume-link" href={assetPath("/files/resume-zhang-wenrui.pdf")} target="_blank">简历 PDF ↗</a>
       </header>
 
       <section className="intro" id="top">
@@ -126,12 +129,12 @@ export default function Home() {
             <span>中共党员</span>
           </div>
           <div className="intro-actions">
-            <a className="primary-button" href="/files/resume-zhang-wenrui.pdf" target="_blank">查看完整简历</a>
+            <a className="primary-button" href={assetPath("/files/resume-zhang-wenrui.pdf")} target="_blank">查看完整简历</a>
             <a className="plain-link" href="#projects">浏览项目作品 ↓</a>
           </div>
         </div>
         <figure className="portrait">
-          <img src="/portrait.webp" alt="张纹瑞个人照片" />
+          <img src={assetPath("/portrait.webp")} alt="张纹瑞个人照片" />
         </figure>
       </section>
 
@@ -174,7 +177,7 @@ export default function Home() {
                 <p>{project.description}</p>
                 <div className="project-footer">
                   <strong>{project.result}</strong>
-                  <a className="project-download" href={project.href} download aria-label={`下载《${project.title}》完整报告 PDF`}>
+                  <a className="project-download" href={assetPath(project.href)} download aria-label={`下载《${project.title}》完整报告 PDF`}>
                     下载完整报告（PDF） ↓
                   </a>
                 </div>
@@ -191,8 +194,8 @@ export default function Home() {
             <div className="group-heading"><h2>国家级及以上</h2><span>{nationalAwards.length} 项</span></div>
             <div className="honor-grid">
               {nationalAwards.map((award) => (
-                <a href={award.image} target="_blank" className="honor-card" key={award.title}>
-                  <img src={award.image} alt={`${award.title}证书`} loading="lazy" />
+                <a href={assetPath(award.image)} target="_blank" className="honor-card" key={award.title}>
+                  <img src={assetPath(award.image)} alt={`${award.title}证书`} loading="lazy" />
                   <div><p>{award.note}</p><h3>{award.title}</h3></div>
                 </a>
               ))}
@@ -202,8 +205,8 @@ export default function Home() {
             <div className="group-heading"><h2>省级</h2><span>{provincialAwards.length} 项</span></div>
             <div className="honor-grid">
               {provincialAwards.map((award) => (
-                <a href={award.image} target="_blank" className="honor-card" key={award.title}>
-                  <img src={award.image} alt={`${award.title}证书`} loading="lazy" />
+                <a href={assetPath(award.image)} target="_blank" className="honor-card" key={award.title}>
+                  <img src={assetPath(award.image)} alt={`${award.title}证书`} loading="lazy" />
                   <div><p>{award.note}</p><h3>{award.title}</h3></div>
                 </a>
               ))}
@@ -223,7 +226,7 @@ export default function Home() {
 
       <footer>
         <div><strong>张纹瑞</strong><p>个人简历与项目作品集</p></div>
-        <div className="footer-links"><a href="mailto:25210680198@m.fudan.edu.cn">发送邮件</a><a href="/files/resume-zhang-wenrui.pdf" target="_blank">简历 PDF</a><a href="#top">返回顶部 ↑</a></div>
+        <div className="footer-links"><a href="mailto:25210680198@m.fudan.edu.cn">发送邮件</a><a href={assetPath("/files/resume-zhang-wenrui.pdf")} target="_blank">简历 PDF</a><a href="#top">返回顶部 ↑</a></div>
       </footer>
     </main>
   );

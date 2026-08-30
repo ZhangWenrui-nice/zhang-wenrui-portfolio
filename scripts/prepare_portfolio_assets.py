@@ -9,12 +9,8 @@ public = workspace / "public"
 
 downloads = {
     Path(r"C:\Users\lenovo\Desktop\秋招投递\基本材料\简历-张纹瑞 - 中文版（最新）.pdf"): "resume-zhang-wenrui.pdf",
-    Path(r"C:\Users\lenovo\Desktop\秋招投递\张纹瑞组诊断报告-富滇银行信用风险评估及管理对策研究.docx"): "fudian-bank-credit-risk.docx",
-    Path(r"C:\Users\lenovo\Desktop\秋招投递\滴滴平台的双边市场机制、竞争策略与反垄断分析.docx"): "didi-platform-economics.docx",
     Path(r"C:\Users\lenovo\Desktop\秋招投递\美赛论文.pdf"): "mcm-paper.pdf",
-    Path(r"C:\Users\lenovo\Desktop\秋招投递\4.7版-工业先锋队-东北老旧工业厂房的改造路径探究（匿）.docx"): "industrial-heritage-renewal.docx",
     Path(r"C:\Users\lenovo\Desktop\秋招投递\课程论文-25210680198-张纹瑞-大语言模型在招聘评价中的偏见识别与治理.pdf"): "llm-recruitment-bias.pdf",
-    Path(r"C:\Users\lenovo\Desktop\2026.3.18同济咨询实习\第十六周\20260707-KY-无为环城河片区城市更新综合提升项目（一期）.docx"): "wuwei-urban-renewal.docx",
 }
 for src, filename in downloads.items():
     destination = public / "files" / filename

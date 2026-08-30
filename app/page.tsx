@@ -81,11 +81,11 @@ const projects = [
 ];
 
 const downloads = [
-  { title: "无为环城河片区城市更新综合提升项目（一期）", type: "DOCX · 项目融资与城市更新", href: "/files/wuwei-urban-renewal.docx" },
-  { title: "滴滴平台的双边市场机制、竞争策略与反垄断分析", type: "DOCX · 平台经济", href: "/files/didi-platform-economics.docx" },
+  { title: "无为环城河片区城市更新综合提升项目（一期）", type: "PDF · 项目融资与城市更新", href: "/files/wuwei-urban-renewal.pdf" },
+  { title: "滴滴平台的双边市场机制、竞争策略与反垄断分析", type: "PDF · 平台经济", href: "/files/didi-platform-economics.pdf" },
   { title: "大语言模型在招聘评价中的偏见识别与治理", type: "PDF · AI 治理", href: "/files/llm-recruitment-bias.pdf" },
-  { title: "富滇银行信用风险评估及管理对策研究", type: "DOCX · 金融风险", href: "/files/fudian-bank-credit-risk.docx" },
-  { title: "东北老旧工业厂房的改造路径探究", type: "DOCX · 城市更新", href: "/files/industrial-heritage-renewal.docx" },
+  { title: "富滇银行信用风险评估及管理对策研究", type: "PDF · 金融风险", href: "/files/fudian-bank-credit-risk.pdf" },
+  { title: "东北老旧工业厂房的改造路径探究", type: "PDF · 城市更新", href: "/files/industrial-heritage-renewal.pdf" },
   { title: "Watch out, the ball with momentum!", type: "PDF · 数学建模（英文）", href: "/files/mcm-paper.pdf" },
 ];
 

@@ -37,11 +37,11 @@ const internships = [
 
 const projects = [
   {
-    title: "富滇银行信用风险评估及管理对策研究",
-    time: "2024.06 — 2024.10",
-    label: "金融风险",
-    description: "基于 2014—2023 年财务及信贷数据和 42 家上市银行样本，构建 PFM、AHP 与 SEM 模型，测得预期违约率 3.548%，识别主要风险来源。",
-    result: "专业初评第一 · 学院一等奖",
+    title: "无为环城河片区城市更新综合提升项目（一期）",
+    time: "2026.03 — 2026.07",
+    label: "项目融资 · 城市更新",
+    description: "围绕环城河片区 3.58 平方公里更新范围，统筹老旧街区、公共服务、历史文化街区、生态修复与市政设施提升，参与建设内容设计、投资估算、经营收入及偿债方案测算。项目总投资约 21.74 亿元，拟银行融资 17.20 亿元。",
+    result: "5 个子项目 · 投融资与现金流整体谋划",
   },
   {
     title: "滴滴平台的双边市场机制、竞争策略与反垄断分析",
@@ -51,11 +51,18 @@ const projects = [
     result: "课程报告 A 评级（前 30%）",
   },
   {
-    title: "Watch out, the ball with momentum!",
-    time: "2024",
-    label: "数学建模",
-    description: "以网球比赛动量为主题，比较 LGBM、XGBoost、SVC、MLP 等模型，结合 Optuna、Logistic、SHAP 与 Sobol 指数完成胜率预测和稳健性检验。",
-    result: "美国大学生数学建模竞赛 M 奖",
+    title: "大语言模型在招聘评价中的偏见识别与治理",
+    time: "2026",
+    label: "AI 治理",
+    description: "选取 DeepSeek、千问和 ChatGPT，围绕三个岗位完成 36 组配对实验；未发现明显性别差异，但识别出突出的候选人顺序偏差。",
+    result: "中欧美制度比较 · 全流程治理框架",
+  },
+  {
+    title: "富滇银行信用风险评估及管理对策研究",
+    time: "2024.06 — 2024.10",
+    label: "金融风险",
+    description: "基于 2014—2023 年财务及信贷数据和 42 家上市银行样本，构建 PFM、AHP 与 SEM 模型，测得预期违约率 3.548%，识别主要风险来源。",
+    result: "专业初评第一 · 学院一等奖",
   },
   {
     title: "东北老旧工业厂房的改造路径探究",
@@ -65,20 +72,21 @@ const projects = [
     result: "多源数据调研与综合建模",
   },
   {
-    title: "大语言模型在招聘评价中的偏见识别与治理",
-    time: "2026",
-    label: "AI 治理",
-    description: "选取 DeepSeek、千问和 ChatGPT，围绕三个岗位完成 36 组配对实验；未发现明显性别差异，但识别出突出的候选人顺序偏差。",
-    result: "中欧美制度比较 · 全流程治理框架",
+    title: "Watch out, the ball with momentum!",
+    time: "2024.01 — 2024.02",
+    label: "数学建模",
+    description: "以网球比赛动量为主题，比较 LGBM、XGBoost、SVC、MLP 等模型，结合 Optuna、Logistic、SHAP 与 Sobol 指数完成胜率预测和稳健性检验。",
+    result: "美国大学生数学建模竞赛 M 奖",
   },
 ];
 
 const downloads = [
-  { title: "富滇银行信用风险评估及管理对策研究", type: "DOCX · 金融风险", href: "/files/fudian-bank-credit-risk.docx" },
+  { title: "无为环城河片区城市更新综合提升项目（一期）", type: "DOCX · 项目融资与城市更新", href: "/files/wuwei-urban-renewal.docx" },
   { title: "滴滴平台的双边市场机制、竞争策略与反垄断分析", type: "DOCX · 平台经济", href: "/files/didi-platform-economics.docx" },
-  { title: "Watch out, the ball with momentum!", type: "PDF · 数学建模（英文）", href: "/files/mcm-paper.pdf" },
-  { title: "东北老旧工业厂房的改造路径探究", type: "DOCX · 城市更新", href: "/files/industrial-heritage-renewal.docx" },
   { title: "大语言模型在招聘评价中的偏见识别与治理", type: "PDF · AI 治理", href: "/files/llm-recruitment-bias.pdf" },
+  { title: "富滇银行信用风险评估及管理对策研究", type: "DOCX · 金融风险", href: "/files/fudian-bank-credit-risk.docx" },
+  { title: "东北老旧工业厂房的改造路径探究", type: "DOCX · 城市更新", href: "/files/industrial-heritage-renewal.docx" },
+  { title: "Watch out, the ball with momentum!", type: "PDF · 数学建模（英文）", href: "/files/mcm-paper.pdf" },
 ];
 
 const nationalAwards = [
